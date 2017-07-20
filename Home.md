@@ -1,0 +1,3 @@
+Welcome to the Free-online-training wiki!
+
+http://mkt.netcomlearning.com/On-Demand-Courses.html?mkt_tok=eyJpIjoiTmpZME1qZzNOR0ZtT1RBMyIsInQiOiJxMlRka014OXBLcXhHRndOcFVcL0l1Z1h2ZUI5a2pnVXFad2dqdnl2ZU0yMnVsdWtqSHBIaUsrZHViZVU4cVA4TitiZ3BPMG9zb3ZmdjltdXpzaVBnWThWRng4UFgrMEZZQ1FFRG1OU2pvdEN3aldVQUJoZitHbFBBWG9ZK2t6YzUifQ%3D%3D - Net Learning Free Online Training
